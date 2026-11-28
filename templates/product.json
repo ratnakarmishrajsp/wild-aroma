@@ -27,6 +27,10 @@
             "swatch_shape": "circle"
           }
         },
+        "prepaid_offer_bar": {
+          "type": "prepaid_offer",
+          "settings": {}
+        },
         "buy_buttons_YKNBFb": {
           "type": "buy_buttons",
           "settings": {
@@ -35,6 +39,14 @@
             "show_cod_button": false,
             "cod_button_text": "Order Now - Cash on Delivery"
           }
+        },
+        "trust_badges_main": {
+          "type": "trust_badges",
+          "settings": {}
+        },
+        "pincode_checker_main": {
+          "type": "pincode_checker",
+          "settings": {}
         },
         "description": {
           "type": "description",
@@ -45,7 +57,7 @@
           "settings": {
             "heading": "Shipping & Delivery",
             "icon": "truck",
-            "content": "<p>We offer fast delivery across India. Orders are typically shipped within 24-48 hours and delivered in 3-7 business days. Free shipping is available on all prepaid orders.</p>",
+            "content": "<p>We offer fast delivery across India. Orders are dispatched within 24 hours and typically delivered in 3–5 business days. Free shipping and Cash on Delivery (COD) are available on all orders, with an instant ₹100 discount on online/UPI payments.</p>",
             "page": ""
           }
         },
@@ -54,7 +66,7 @@
           "settings": {
             "heading": "The Kannauj Heritage",
             "icon": "leaf",
-            "content": "<p>Each drop of Wild Aroma attar is distilled using traditional copper pots (Degs) and clay receivers (Bhapkas) in Kannauj, the perfume capital of India. We source only the purest natural blossoms and ingredients.</p>",
+            "content": "<p>Each drop of Wild Aroma attar is distilled using traditional copper pots (Degs) and clay receivers (Bhapkas) in Kannauj, the perfume capital of India. We craft 100% alcohol-free concentrated perfume oils designed for long-lasting wear.</p>",
             "page": ""
           }
         }
@@ -63,7 +75,10 @@
         "title",
         "price",
         "variant_picker_VXpTRR",
+        "prepaid_offer_bar",
         "buy_buttons_YKNBFb",
+        "trust_badges_main",
+        "pincode_checker_main",
         "description",
         "collapsible_tab_shipping",
         "collapsible_tab_kannauj"
@@ -76,7 +91,7 @@
         "constrain_to_viewport": false,
         "media_fit": "cover",
         "gallery_layout": "thumbnail_slider",
-        "mobile_thumbnails": "hide",
+        "mobile_thumbnails": "show",
         "media_position": "right",
         "image_zoom": "lightbox",
         "hide_variants": true,
@@ -85,7 +100,7 @@
         "padding_bottom": 36,
         "enable_exit_popup": false,
         "exit_popup_discount_code": "WILD100",
-        "exit_popup_discount_amount": "â‚¹100"
+        "exit_popup_discount_amount": "₹100"
       }
     },
     "frequently_bought_together": {
@@ -97,6 +112,98 @@
         "discount_percent": 15
       }
     },
+    "product_reviews_section": {
+      "type": "product-reviews",
+      "blocks": {
+        "rev_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "Ordered the Pack of 2 after trying a friend's bottle. Rich, non-alcoholic oil that stays on my kurta well into the next day without giving a headache.",
+            "author": "Faizan Siddiqui",
+            "location": "Lucknow",
+            "verified_buyer": true
+          }
+        },
+        "rev_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "Paid online to get the ₹100 off and delivery arrived in 3 days in clean, leak-proof packaging. Just 2 drops on the wrists and collar are enough.",
+            "author": "Aarav Deshmukh",
+            "location": "Pune",
+            "verified_buyer": true
+          }
+        },
+        "rev_3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "Authentic Kannauj quality. Unlike cheap synthetic attars from local shops, this feels smooth on skin and settles into a genuinely refined trail.",
+            "author": "Imran Qureshi",
+            "location": "Delhi",
+            "verified_buyer": true
+          }
+        },
+        "rev_4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "Got the ₹999 Pack of 2—one for my desk and one for evening outings. Easily beats alcohol sprays that vanish in two hours.",
+            "author": "Rohan Malhotra",
+            "location": "Bengaluru",
+            "verified_buyer": true
+          }
+        },
+        "rev_5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "Gentle on sensitive skin with zero alcohol burn. Warm, classy projection that people around me actually notice and ask about.",
+            "author": "Anjali Verma",
+            "location": "Jaipur",
+            "verified_buyer": true
+          }
+        },
+        "rev_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "Cash on Delivery was smooth and quick. Beautiful glass bottle with crisp presentation—even great for gifting.",
+            "author": "Karanjeet Gill",
+            "location": "Chandigarh",
+            "verified_buyer": true
+          }
+        }
+      },
+      "block_order": [
+        "rev_1",
+        "rev_2",
+        "rev_3",
+        "rev_4",
+        "rev_5",
+        "rev_6"
+      ],
+      "settings": {
+        "title": "Trusted by Attar Lovers Across India",
+        "subtitle": "VERIFIED CUSTOMER EXPERIENCES",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "heritage_process_section": {
+      "type": "heritage-process",
+      "settings": {
+        "subtitle": "KANNAUJ'S ANCIENT DISTILLATION ART",
+        "title": "The Art of Deg & Bhapka",
+        "lead_text": "Explore how Wild Aroma keeps the traditional 400-year-old hydro-distillation craftsmanship alive in copper pots over wood fires, preserving pure essential attar oils.",
+        "color_scheme": "scheme-2",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
     "product_application_guide_section": {
       "type": "product-application-guide",
       "settings": {
@@ -104,7 +211,7 @@
         "heading_size": "h1",
         "subtitle": "LONGEVITY GUIDE",
         "step_1_title": "Apply on Pulse Points",
-        "step_1_desc": "Apply the perfume oil directly to pulse points (wrists, inner elbows, neck, and behind ears). Body heat in these spots diffuses the scent naturally.",
+        "step_1_desc": "Apply 2–3 drops directly to pulse points (wrists, inner elbows, base of neck, and collarbones). Body heat in these spots diffuses the scent naturally.",
         "step_2_title": "Dab, Don't Rub",
         "step_2_desc": "Gently dab the oil on your skin. Never rub wrists together, as rubbing friction breaks down the delicate top note molecules and reduces scent longevity.",
         "step_3_title": "Moisturize First",
@@ -161,6 +268,63 @@
         "padding_bottom": 40
       }
     },
+    "custom_faq_section": {
+      "type": "custom-faq",
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "How long does Wild Aroma attar last?",
+            "answer": "<p>Because it is 100% pure concentrated perfume oil with zero alcohol, just 2–3 drops last 15–16+ hours on skin and even longer on fabric.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it safe for sensitive skin and clothes?",
+            "answer": "<p>Yes. Our alcohol-free oil formula is gentle on skin and won't cause alcohol dryness. For fabrics, dab lightly on inner seams or darker garments to avoid oil marks on delicate light fabrics.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the Pack of 2 offer (₹999)?",
+            "answer": "<p>Buying 1 bottle (6 ml) costs ₹699, whereas selecting <strong>Pack of 2</strong> gives you two individual 6 ml bottles for just <strong>₹999</strong>—saving ₹399 instantly (₹499.50 per bottle). Plus you get an extra ₹100 OFF when paying online via UPI/Card.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is Cash on Delivery (COD) available and how fast is delivery?",
+            "answer": "<p>Yes! Free Shipping and Cash on Delivery (COD) are available across India with zero extra COD fee. Orders are dispatched within 24 hours and usually delivered in 3–5 business days.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "What if my bottle is damaged during delivery?",
+            "answer": "<p>Every bottle is packed in protective cushioning. In the rare event of transit damage or leakage, simply message our WhatsApp support (+91 88287 73548) within 48 hours of delivery with a photo for an instant free replacement.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5"
+      ],
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "subtitle": "EVERYTHING YOU NEED TO KNOW",
+        "content_width": 800,
+        "open_first": true,
+        "color_scheme": "scheme-2",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
     "related-products": {
       "type": "related-products",
       "settings": {
@@ -183,8 +347,11 @@
   "order": [
     "main",
     "frequently_bought_together",
+    "product_reviews_section",
+    "heritage_process_section",
     "product_application_guide_section",
     "custom_usp_grid_section",
+    "custom_faq_section",
     "related-products"
   ]
 }

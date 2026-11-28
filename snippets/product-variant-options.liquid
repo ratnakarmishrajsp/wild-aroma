@@ -80,6 +80,22 @@
       additional_props: input_dataset
     %}
   {%- elsif picker_type == 'button' -%}
+    {%- liquid
+      assign matched_variant = null
+      if product.options_with_values.size == 1
+        for v in product.variants
+          if v.option1 == value
+            assign matched_variant = v
+            break
+          endif
+        endfor
+      endif
+      assign val_down = value | downcase
+      assign is_pack2 = false
+      if val_down contains 'pack of 2' or val_down contains 'pack 2' or val_down contains '2 x' or val_down contains '2 ×'
+        assign is_pack2 = true
+      endif
+    -%}
     <input
       type="radio"
       id="{{ input_id }}"
@@ -94,8 +110,22 @@
       {% endif %}
       {{ input_dataset }}
     >
-    <label for="{{ input_id }}">
-      {{ value -}}
+    <label for="{{ input_id }}"{% if matched_variant %} class="wa-pack-pill{% if is_pack2 %} wa-pack-pill--popular{% endif %}"{% endif %}>
+      {%- if is_pack2 and matched_variant and matched_variant.compare_at_price > matched_variant.price -%}
+        {%- assign pack_save = matched_variant.compare_at_price | minus: matched_variant.price | money_without_trailing_zeros -%}
+        <span class="wa-pack-badge">SAVE {{ pack_save }} · MOST POPULAR</span>
+      {%- elsif is_pack2 -%}
+        <span class="wa-pack-badge">MOST POPULAR</span>
+      {%- endif -%}
+      <span class="wa-pack-pill__title">{{ value -}}</span>
+      {%- if matched_variant -%}
+        <span class="wa-pack-pill__price">
+          {{ matched_variant.price | money_without_trailing_zeros }}
+          {%- if is_pack2 and matched_variant.compare_at_price > matched_variant.price -%}
+            <s class="wa-pack-pill__mrp">{{ matched_variant.compare_at_price | money_without_trailing_zeros }}</s>
+          {%- endif -%}
+        </span>
+      {%- endif -%}
       {{ label_unavailable }}
     </label>
   {%- elsif picker_type == 'dropdown' or picker_type == 'swatch_dropdown' -%}

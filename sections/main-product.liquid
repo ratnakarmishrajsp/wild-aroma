@@ -809,6 +809,50 @@
                 </product-recommendations>
               {%- when 'icon-with-text' -%}
                 {% render 'icon-with-text', block: block %}
+              {%- when 'prepaid_offer' -%}
+                {%- assign sel_v = product.selected_or_first_available_variant -%}
+                {%- assign sel_prepaid = sel_v.price | minus: 10000 -%}
+                <div class="wa-prepaid-callout" id="WaPrepaidCallout-{{ section.id }}" {{ block.shopify_attributes }}>
+                  <span class="wa-prepaid-callout__badge">INSTANT ₹100 OFF</span>
+                  <span class="wa-prepaid-callout__text">
+                    Pay Online (UPI/Card) for <strong data-wa-prepaid-price>{{ sel_prepaid | money_without_trailing_zeros }}</strong> &middot; Free Express COD Available
+                  </span>
+                </div>
+              {%- when 'trust_badges' -%}
+                <div class="product__trust-badges" {{ block.shopify_attributes }}>
+                  <div class="trust-badge-item">
+                    <span class="trust-badge-icon" aria-hidden="true">🌿</span>
+                    <div class="trust-badge-text">
+                      <strong>100% Pure &amp; Alcohol-Free</strong>
+                      <span>Concentrated Kannauj Deg-Bhapka perfume oil, gentle on skin</span>
+                    </div>
+                  </div>
+                  <div class="trust-badge-item">
+                    <span class="trust-badge-icon" aria-hidden="true">⏳</span>
+                    <div class="trust-badge-text">
+                      <strong>All-Day Long-Lasting Sillage</strong>
+                      <span>2–3 drops stay rich and projecting for 15–16+ hours</span>
+                    </div>
+                  </div>
+                  <div class="trust-badge-item">
+                    <span class="trust-badge-icon" aria-hidden="true">🚚</span>
+                    <div class="trust-badge-text">
+                      <strong>Free Express Shipping &amp; Cash on Delivery</strong>
+                      <span>Dispatched in 24 hours · Pay when it arrives at your door</span>
+                    </div>
+                  </div>
+                  <div class="trust-badge-item">
+                    <span class="trust-badge-icon" aria-hidden="true">🛡️</span>
+                    <div class="trust-badge-text">
+                      <strong>Leak-Proof Packaging &amp; Easy Replacement</strong>
+                      <span>Transit damage? Instant free replacement via WhatsApp support</span>
+                    </div>
+                  </div>
+                </div>
+              {%- when 'pincode_checker' -%}
+                <div {{ block.shopify_attributes }}>
+                  {% render 'pincode-checker' %}
+                </div>
             {%- endcase -%}
           {%- endfor -%}
           <a href="{{ product.url }}" class="link product__view-details animate-arrow">
@@ -2374,6 +2418,18 @@
       "settings": []
     },
     {
+      "type": "prepaid_offer",
+      "name": "Prepaid Offer Callout",
+      "limit": 1,
+      "settings": []
+    },
+    {
+      "type": "pincode_checker",
+      "name": "Pincode Checker",
+      "limit": 1,
+      "settings": []
+    },
+    {
       "type": "whatsapp_button",
       "name": "WhatsApp Order Button",
       "limit": 1,
@@ -2677,6 +2733,89 @@
     font-size: 1.3rem;
     color: #4a453e;
     font-weight: 500;
+  }
+
+  /* Pack Selector Pills & Prepaid Offer Callout */
+  .product-form__input--pill input[type='radio'] + label.wa-pack-pill {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+    min-width: 14.5rem;
+    padding: 1.15rem 1.4rem;
+    border-radius: 10px !important;
+    border: 1.5px solid #d9d0c3 !important;
+    background: #ffffff !important;
+    color: #1a120b !important;
+    text-align: left;
+    margin: 0.8rem 0.8rem 0.3rem 0 !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  }
+  .product-form__input--pill input[type='radio']:checked + label.wa-pack-pill {
+    border-color: #17120d !important;
+    background: #fcf8ef !important;
+    color: #17120d !important;
+    box-shadow: 0 4px 14px rgba(184, 151, 79, 0.22);
+  }
+  .product-form__input--pill input[type='radio'] + label.wa-pack-pill--popular {
+    border-color: #b8974f !important;
+  }
+  .wa-pack-badge {
+    position: absolute;
+    top: -1rem;
+    left: 1rem;
+    background: linear-gradient(135deg, #b8974f 0%, #9c7a32 100%);
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  .wa-pack-pill__title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .wa-pack-pill__price {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #8a6b27;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+  .wa-pack-pill__mrp {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #8b8175;
+  }
+  .wa-prepaid-callout {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    padding: 0.95rem 1.25rem;
+    margin: 1rem 0 1.4rem;
+    background: linear-gradient(135deg, #faf5e8 0%, #fffdf8 100%);
+    border: 1px solid #dec68e;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    color: #1a120b;
+    line-height: 1.4;
+  }
+  .wa-prepaid-callout__badge {
+    background: #17120d;
+    color: #f5dfaa;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    padding: 0.28rem 0.65rem;
+    border-radius: 4px;
+    white-space: nowrap;
   }
 
   /* Trust Badges */
@@ -3299,6 +3438,23 @@
 
       observer.observe(buyButton);
     }
+
+    // Keep sticky bar price & prepaid callout synced on variant change
+    document.addEventListener('change', function () {
+      const selEl = document.querySelector('variant-selects [data-selected-variant]');
+      if (!selEl) return;
+      try {
+        const v = JSON.parse(selEl.textContent);
+        const stickyPrice = document.querySelector('.wa-mhc-sticky-bar__price');
+        if (stickyPrice && v && typeof v.price === 'number') {
+          stickyPrice.textContent = 'Rs. ' + Math.round(v.price / 100);
+        }
+        const prepEl = document.querySelector('[data-wa-prepaid-price]');
+        if (prepEl && v && typeof v.price === 'number') {
+          prepEl.textContent = 'Rs. ' + Math.max(0, Math.round((v.price - 10000) / 100));
+        }
+      } catch (e) {}
+    });
 
     // 5. Live Sales Notification Loop (Deterministic Unique Buyers per Product)
     const productId = {{ product.id | default: 0 }};
