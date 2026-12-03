@@ -1,0 +1,275 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_VXpTRR": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "prepaid_offer_bar": {
+          "type": "prepaid_offer",
+          "settings": {}
+        },
+        "buy_buttons_YKNBFb": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "show_cod_button": false,
+            "cod_button_text": "Order Now - Cash on Delivery"
+          }
+        },
+        "trust_badges_main": {
+          "type": "trust_badges",
+          "settings": {}
+        },
+        "pincode_checker_main": {
+          "type": "pincode_checker",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "collapsible_tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & Delivery",
+            "icon": "truck",
+            "content": "<p>We offer fast delivery across India. Orders are dispatched within 24 hours and typically delivered in 3–5 business days. Free shipping and Cash on Delivery (COD) are available on all orders, with an instant ₹100 discount on online/UPI payments.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_kannauj": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "The Kannauj Heritage",
+            "icon": "leaf",
+            "content": "<p>Each drop of Wild Aroma attar is distilled using traditional copper pots (Degs) and clay receivers (Bhapkas) in Kannauj, the perfume capital of India. We craft 100% alcohol-free concentrated perfume oils designed for long-lasting wear.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "variant_picker_VXpTRR",
+        "prepaid_offer_bar",
+        "buy_buttons_YKNBFb",
+        "trust_badges_main",
+        "pincode_checker_main",
+        "description",
+        "collapsible_tab_shipping",
+        "collapsible_tab_kannauj"
+      ],
+      "settings": {
+        "enable_mobile_sticky_buy": true,
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-2",
+        "media_size": "small",
+        "constrain_to_viewport": false,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "right",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "enable_exit_popup": false,
+        "exit_popup_discount_code": "WILD100",
+        "exit_popup_discount_amount": "₹100"
+      }
+    },
+    "frequently_bought_together": {
+      "type": "frequently-bought-together",
+      "settings": {
+        "heading": "Frequently Bought Together",
+        "subheading": "Pair with a complementary scent for layered luxury and instant savings.",
+        "bundle_product_1": "",
+        "discount_percent": 15
+      }
+    },
+    "heritage_process_section": {
+      "type": "heritage-process",
+      "settings": {
+        "subtitle": "KANNAUJ'S ANCIENT DISTILLATION ART",
+        "title": "The Art of Deg & Bhapka",
+        "lead_text": "Explore how Wild Aroma keeps the traditional 400-year-old hydro-distillation craftsmanship alive in copper pots over wood fires, preserving pure essential attar oils.",
+        "color_scheme": "scheme-2",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "product_application_guide_section": {
+      "type": "product-application-guide",
+      "settings": {
+        "title": "How To Apply Concentrated Attar",
+        "heading_size": "h1",
+        "subtitle": "LONGEVITY GUIDE",
+        "step_1_title": "Apply on Pulse Points",
+        "step_1_desc": "Apply 2–3 drops directly to pulse points (wrists, inner elbows, base of neck, and collarbones). Body heat in these spots diffuses the scent naturally.",
+        "step_2_title": "Dab, Don't Rub",
+        "step_2_desc": "Gently dab the oil on your skin. Never rub wrists together, as rubbing friction breaks down the delicate top note molecules and reduces scent longevity.",
+        "step_3_title": "Moisturize First",
+        "step_3_desc": "Fragrance lasts significantly longer on moisturized skin. Apply an unscented moisturizer or lotion to pulse points before dabbing your attar.",
+        "color_scheme": "scheme-1",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "custom_usp_grid_section": {
+      "type": "custom-usp-grid",
+      "blocks": {
+        "usp_1": {
+          "type": "usp",
+          "settings": {
+            "icon": "perfume",
+            "title": "100% Alcohol-Free",
+            "text": "Pure concentrated perfume oil that is gentle on your skin."
+          }
+        },
+        "usp_2": {
+          "type": "usp",
+          "settings": {
+            "icon": "stopwatch",
+            "title": "Long Lasting",
+            "text": "Carefully selected ingredients that keep you fragrant all day long."
+          }
+        },
+        "usp_3": {
+          "type": "usp",
+          "settings": {
+            "icon": "leaf",
+            "title": "Natural Craftsmanship",
+            "text": "Traditional steam distillation process (Deg-Bhapka) from Kannauj."
+          }
+        },
+        "usp_4": {
+          "type": "usp",
+          "settings": {
+            "icon": "heart",
+            "title": "Premium & Pure",
+            "text": "No animal testing, crafted with clean and authentic ingredients."
+          }
+        }
+      },
+      "block_order": [
+        "usp_1",
+        "usp_2",
+        "usp_3",
+        "usp_4"
+      ],
+      "settings": {
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "custom_faq_section": {
+      "type": "custom-faq",
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "How long does Wild Aroma attar last?",
+            "answer": "<p>Because it is 100% pure concentrated perfume oil with zero alcohol, just 2–3 drops last 15–16+ hours on skin and even longer on fabric.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it safe for sensitive skin and clothes?",
+            "answer": "<p>Yes. Our alcohol-free oil formula is gentle on skin and won't cause alcohol dryness. For fabrics, dab lightly on inner seams or darker garments to avoid oil marks on delicate light fabrics.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the Pack of 2 offer (₹1,099)?",
+            "answer": "<p>Buying 1 bottle (12 ml) costs ₹799, whereas selecting <strong>Pack of 2</strong> gives you two individual 12 ml bottles for just <strong>₹1,099</strong>—saving ₹499 instantly (₹549.50 per bottle). Plus you get an extra ₹100 OFF when paying online via UPI/Card.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is Cash on Delivery (COD) available and how fast is delivery?",
+            "answer": "<p>Yes! Free Shipping and Cash on Delivery (COD) are available across India with zero extra COD fee. Orders are dispatched within 24 hours and usually delivered in 3–5 business days.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "What if my bottle is damaged during delivery?",
+            "answer": "<p>Every bottle is packed in protective cushioning. In the rare event of transit damage or leakage, simply message our WhatsApp support (+91 88287 73548) within 48 hours of delivery with a photo for an instant free replacement.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5"
+      ],
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "subtitle": "EVERYTHING YOU NEED TO KNOW",
+        "content_width": 800,
+        "open_first": true,
+        "color_scheme": "scheme-2",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Other industry favorites",
+        "heading_size": "h2",
+        "products_to_show": 5,
+        "columns_desktop": 5,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 44
+      }
+    }
+  },
+  "order": [
+    "main",
+    "frequently_bought_together",
+    "heritage_process_section",
+    "product_application_guide_section",
+    "custom_usp_grid_section",
+    "custom_faq_section",
+    "related-products"
+  ]
+}
